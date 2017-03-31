@@ -8,7 +8,7 @@ username = os.getenv("CONAN_USERNAME", "genvidtech")
 
 class JpegcompressorTestConan(ConanFile):
     settings = "os", "compiler", "build_type", "arch"
-    requires = "jpeg-compressor/v104@%s/%s" % (username, channel)
+    requires = "jpeg-compressor/104@%s/%s" % (username, channel)
     generators = "cmake"
 
     def build(self):

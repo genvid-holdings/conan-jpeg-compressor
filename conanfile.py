@@ -4,7 +4,7 @@ import shutil
 
 class JpegcompressorConan(ConanFile):
     name = "jpeg-compressor"
-    version = "v104"
+    version = "104"
     license = "Public Domain"
     url = "https://bitbucket.org/genvidtech/conan-jpeg-compressor"
     settings = "os", "compiler", "build_type", "arch"
@@ -13,7 +13,7 @@ class JpegcompressorConan(ConanFile):
 
     def source(self):
         self.run("git clone https://github.com/richgel999/jpeg-compressor")
-        self.run("cd jpeg-compressor && git checkout %s" % self.version)
+        self.run("cd jpeg-compressor && git checkout v%s" % self.version)
         shutil.copy("CMakeLists.txt", "jpeg-compressor/CMakeLists.txt")
 
     def build(self):
