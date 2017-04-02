@@ -24,6 +24,7 @@ class JpegcompressorConan(ConanFile):
     def package(self):
         self.copy("*.h", dst="include", src="jpeg-compressor")
         self.copy("*jpge.lib", dst="lib", keep_path=False)
+        self.copy("*jpge.a", dst="lib", keep_path=False)
 
     def package_info(self):
         self.cpp_info.libs = ["jpge"]
